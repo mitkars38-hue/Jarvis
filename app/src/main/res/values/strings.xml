@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_setup">Setup</string>
+    <string name="status_offline_ready">OFFLINE ENGINE READY</string>
+    <string name="status_hybrid_ready">HYBRID AI READY</string>
+    <string name="status_listening">LISTENING…</string>
+    <string name="status_thinking">ANALYZING…</string>
+    <string name="status_speaking">SPEAKING…</string>
+    <string name="hint_command_input">Speak or type a command (e.g. Call Mom, Open YouTube…)</string>
+    <string name="cd_arc_reactor_mic">Activate Jarvis voice command</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_send_command">Execute command</string>
+    <string name="cd_toggle_privacy">Toggle offline privacy mode</string>
+    <string name="cd_add_item">Add item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_complete_item">Mark complete</string>
+    <string name="action_confirm">Confirm Action</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="reminder_channel_name">Jarvis Reminders</string>
+    <string name="reminder_channel_desc">Scheduled voice reminders and daily briefings from Jarvis</string>
+    <string name="empty_schedule_title">No scheduled items yet</string>
+    <string name="empty_schedule_tip">Tap + or say \"Add schedule Gym at 6 PM\"</string>
+    <string name="empty_reminders_title">No active reminders</string>
+    <string name="empty_reminders_tip">Say \"Remind me to call Dad in 20 minutes\"</string>
+    <string name="empty_memory_title">Smart Memory is clear</string>
+    <string name="empty_memory_tip">Say \"Remember my favorite music is Arijit Singh\"</string>
+    <string name="empty_logs_title">No command history yet</string>
+    <string name="empty_logs_tip">Every offline and AI action is logged privately on your phone</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Personal voice-controlled Android assistant with offline command execution, phone automation, daily schedules, reminders, and intelligent AI planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
